@@ -2,6 +2,15 @@
 
 一个仿 MeeGo / 诺基亚 N9 桌面视觉与交互风格的 Android 第三方桌面。
 
+## 版本更新
+### v2.0
+- 主页卡片：卡片尺寸长宽比改为与屏幕尺寸一致。
+- 音乐卡片：增加上一曲、播放/暂停、下一曲操作按钮。
+- 视频卡片：增加播放/暂停操作按钮。
+- 检查更新：增加版本检查更新功能，下载到 `Download` 目录后自动拉起安装。
+![主页](https://github.com/kouxiaofang/meego-launcher/blob/bb6ac4bf9aa67b558fdf6e54e8e6474ef947f0a0/v2.0%E5%8D%A1%E7%89%87%E6%93%8D%E4%BD%9C.jpg?raw=true)
+![主页](https://github.com/kouxiaofang/meego-launcher/blob/bb6ac4bf9aa67b558fdf6e54e8e6474ef947f0a0/v2.0%E6%A3%80%E6%9F%A5%E6%9B%B4%E6%96%B0.jpg?raw=true)
+
 ## 应用特点
 
 > **后台主页、应用抽屉页、小部件页左右滑动循环显示**
