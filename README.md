@@ -11,7 +11,7 @@ A third-party Android launcher that recreates the look and feel of the MeeGo / N
 
 ### v2.0
 - Home cards: the card aspect ratio now matches the screen size.
-- Music card: added previous, play/pause and next controls.
+- Music card: added previous, play/pause and next controls, this needs notification read, reply & control access.
 - Video card: added a play/pause button.
 - Check for updates: added version checking; the APK is downloaded to `Download` and the installer is launched automatically.
 
