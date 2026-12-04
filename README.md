@@ -1,71 +1,72 @@
 # meego-launcher
 
-一个仿 MeeGo / 诺基亚 N9 桌面视觉与交互风格的 Android 第三方桌面。
+A third-party Android launcher that recreates the look and feel of the MeeGo / Nokia N9 home screen.
 
-## 版本更新
+## Release Notes
+
+### v3.0
+- Added English and Traditional Chinese: English is the default, and the matching language is shown automatically when the system language is one of the bundled locales.
+- The default animation is suppressed; the home screen and app drawer animations are redrawn to mimic HyperOS 4.
+- App clones are shown as independent entries instead of sharing the main app's entry.
+
 ### v2.0
-- 主页卡片：卡片尺寸长宽比改为与屏幕尺寸一致。
-- 音乐卡片：增加上一曲、播放/暂停、下一曲操作按钮。
-- 视频卡片：增加播放/暂停操作按钮。
-- 检查更新：增加版本检查更新功能，下载到 `Download` 目录后自动拉起安装。
-![主页](https://github.com/kouxiaofang/meego-launcher/blob/36e621762d548115eb00e571f27f34bcc8a13924/v2.0%E5%8D%A1%E7%89%87%26%E6%9B%B4%E6%96%B0.jpg?raw=true)
+- Home cards: the card aspect ratio now matches the screen size.
+- Music card: added previous, play/pause and next controls.
+- Video card: added a play/pause button.
+- Check for updates: added version checking; the APK is downloaded to `Download` and the installer is launched automatically.
 
-## 应用特点
+### v1.0
+> **The home screen, app drawer and widgets page loop horizontally when swiped**
 
-> **后台主页、应用抽屉页、小部件页左右滑动循环显示**
+### Card-style recents home
+- Recent tasks are laid out as cards: swipe down to open the menu, long-press a card to enter clean-up mode, tap the × to stop that app's background process, and swipe down to clean all background tasks at once.
 
-### 卡片式后台主页
-- 最近任务以卡片形式平铺，下拉进入菜单，长按卡片进入清理模式，单击叉号结束对应应用的后台进程，下拉可一键清理后台。
-![主页](https://github.com/kouxiaofang/meego-launcher/blob/91ee6184716ad63e2596ec3b54a31760a2b2843a/%E4%B8%BB%E9%A1%B5.jpg?raw=true)
+### App drawer
+- Supports switching between 4/5-column layouts, hiding/showing labels, placing folders first/last, and hiding/showing notification badges; swipe down to open the menu.
 
-### 应用抽屉页
-- 支持4/5列布局切换、隐藏/显示文字、文件夹显示在最前/最后、隐藏/显示通知角标，下拉进入菜单操作。
-![应用抽屉页](https://github.com/kouxiaofang/meego-launcher/blob/91ee6184716ad63e2596ec3b54a31760a2b2843a/%E5%BA%94%E7%94%A8%E6%8A%BD%E5%B1%89.jpg?raw=true)
+### Widgets page
+- HyperOS does not expose its built-in clock and weather widgets, so this project ships two clock widgets and two weather widgets of its own. The widgets page can be closed.
 
-### 小部件页
-- 因hyperos不暴漏时钟和天气内置小部件，所以自己给时钟、天气各做了2个小部件。支持关闭小部件页，看个人操作习惯。
-![小部件页](https://github.com/kouxiaofang/meego-launcher/blob/91ee6184716ad63e2596ec3b54a31760a2b2843a/%E5%B0%8F%E9%83%A8%E4%BB%B6.jpg?raw=true)
-
-### 其他
-- 双击桌面空白处锁屏（需要 Shizuku 或 Root）。
-- 备份 / 恢复：可以将应用抽屉布局与小部件布局导出到 `Download/MeegoBackup`，换机或重装后可一键恢复。
-- 全部 UI 为毛玻璃风格，代码绘制，无图片资源依赖。
+### Misc
+- Double-tap an empty area of the home screen to lock the screen (requires Shizuku or Root).
+- Backup / restore: export the app drawer layout and the widget layout to `Download/MeegoBackup`, and restore them with one tap after switching phones or reinstalling.
 
 
-## 运行依赖
+## Requirements
 
-> **后台任务显示与管理依赖root权限或最新版本的 Shizuku，并保持 Shizuku 服务处于运行状态。**
+> **Displaying and managing background tasks requires root or the latest version of Shizuku, with the Shizuku service kept running.**
 
-- 桌面本身可以启动并展示，但以下核心能力依赖 Shizuku（或 Root）授权：
-  - 卡片页结束其他应用的后台进程；
-  - 双击锁屏；
-  - 读取应用使用记录（也可单独授予"查看使用情况"权限）。
-- Shizuku 版本过旧或不处于运行状态时，相关功能会降级或不可用，并在页面上给出提示。
-- 无 Root、无 Shizuku、也无"使用情况访问"权限时，卡片页可能显示为空并附带权限提示卡。
-
-
-## 兼容性声明
-
-本项目**仅在 HyperOS 4 的小米真机上做过测试**，未在其他品牌、其他系统版本或其他机型上验证。
-
-由于大量依赖系统私有的窗口 inset 行为、`AppWidgetHost` 实现细节与 Shizuku 授权流程，**不保证在其他品牌或其他系统的手机上能正常运行**（可能出现布局偏移、小部件无法添加、进程结束后台失败、闪退等问题）。
-
-在非 HyperOS 4 设备上使用前请自行评估，出现问题时欢迎反馈，但不承诺修复。
+- The launcher itself starts and displays, but the following core features depend on Shizuku (or Root) authorization:
+  - Reading app usage records (the "Usage access" permission can also be granted separately).
+  - Stopping other apps' background processes from the card page.
+  - Double-tap to lock the screen.
+- If Shizuku is outdated or not running, the related features degrade or become unavailable, and a hint is shown on the page.
+- Without Root, Shizuku or "Usage access", the card page may appear empty with a permission hint card.
 
 
-## 声明
+## Compatibility
 
-- 本项目为个人学习与非商业用途的仿制实现，视觉风格致敬 MeeGo / 诺基亚 N9。
-- MeeGo、Nokia 及相关商标、界面设计的权利归其各自权利人所有，本项目与其无任何隶属或授权关系。
-- 项目中的图标、名称等素材如有侵权，请通过项目 Issue 或仓库主页联系作者，作者会在收到通知后立即删除相关内容。
+This project has **only been tested on a real Xiaomi phone running HyperOS 4**; it has not been verified on other brands, system versions or models.
 
+Because it relies heavily on private system window inset behavior, `AppWidgetHost` implementation details and the Shizuku authorization flow, **it is not guaranteed to run correctly on phones from other brands or on other systems** (layout offsets, widgets that cannot be added, failures to stop background processes, crashes, etc. may occur).
 
-## 致谢
-
-- [Shizuku](https://github.com/RikkaApps/Shizuku)（RikkaApps）—— 免 Root 的特权调用方案。
-- [Open-Meteo](https://open-meteo.com/) 与 [ip-api](https://ip-api.com/) —— 免费天气与地理数据。
+Please evaluate the risks yourself before using it on a device that is not running HyperOS 4. Feedback on issues is welcome, but fixes are not guaranteed.
 
 
-## 打赏
-- 如喜欢此应用并支持作者继续开发完善，可以微信打赏，钞能力将有效提升作者的开发效率。
-![打赏二维码](https://github.com/kouxiaofang/meego-launcher/blob/09d942cd11d8ce29e3d064a3ee6bab4fa01dde3d/wechatpay.png?raw=true)
+## Disclaimer
+
+- This project is a personal, non-commercial reimplementation; its visual style pays tribute to MeeGo / Nokia N9.
+- MeeGo, Nokia and related trademarks and interface designs belong to their respective owners; this project is not affiliated with or authorized by them.
+- If any icon, name or other asset in this project infringes copyright, please contact the author through the project Issues or the repository page, and the content will be removed immediately upon notice.
+
+
+## Acknowledgements
+
+- [Shizuku](https://github.com/RikkaApps/Shizuku) (RikkaApps) — privileged API access without root.
+- [Open-Meteo](https://open-meteo.com/) and [ip-api](https://ip-api.com/) — free weather and geolocation data.
+- [Photon](https://photon.komoot.io/) (Komoot) — multilingual geocoding based on OpenStreetMap, used for city search in non-Latin languages.
+
+
+## Donate
+- If you like this app and want to support its continued development, you can tip the author via WeChat. Support directly speeds up development.
+![Donation QR code](https://github.com/kouxiaofang/meego-launcher/blob/09d942cd11d8ce29e3d064a3ee6bab4fa01dde3d/wechatpay.png?raw=true)
