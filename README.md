@@ -69,4 +69,4 @@ Please evaluate the risks yourself before using it on a device that is not runni
 
 ## Donate
 - If you like this app and want to support its continued development, you can tip the author via WeChat. Support directly speeds up development.
--![Donation QR code](https://github.com/kouxiaofang/meego-launcher/blob/09d942cd11d8ce29e3d064a3ee6bab4fa01dde3d/wechatpay.png?raw=true)
+- ![Donation QR code](https://github.com/kouxiaofang/meego-launcher/blob/09d942cd11d8ce29e3d064a3ee6bab4fa01dde3d/wechatpay.png?raw=true)
