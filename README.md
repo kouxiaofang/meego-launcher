@@ -53,7 +53,7 @@
 - 备份/恢复：将应用抽屉布局和小组件布局导出到 `Download/MeegoBackup`，换机或重装后一键恢复。
 
 
-## Requirements
+## Requirements / 运行要求
 
 > **Displaying and managing background tasks requires root or the latest version of Shizuku, with the Shizuku service kept running.**
 > **主页显示和管理后台任务需要 root 或最新版 Shizuku，并保持 Shizuku 服务运行。**
@@ -72,7 +72,7 @@
 - 没有 Root、Shizuku 或“使用情况访问”时，卡片页面可能显示为空，并带有权限提示卡片。
 
 
-## Compatibility
+## Compatibility / 兼容性
 
 This project has **only been tested on a real Xiaomi phone running HyperOS 4**; it has not been verified on other brands, system versions or models.
 本项目**仅在运行 HyperOS 4 的真实小米手机上测试过**；尚未在其他品牌、系统版本或机型上验证。
@@ -83,7 +83,7 @@ Because it relies heavily on private system window inset behavior, `AppWidgetHos
 Please evaluate the risks yourself before using it on a device that is not running HyperOS 4. Feedback on issues is welcome, but fixes are not guaranteed.
 在非 HyperOS 4 的设备上使用前自行评估风险。欢迎反馈问题，但不保证修复。
 
-## Disclaimer
+## Disclaimer / 免责声明
 
 - This project is a personal, non-commercial reimplementation; its visual style pays tribute to MeeGo / Nokia N9.
 - 本项目是个人非商业的重新实现；其视觉风格致敬 MeeGo / Nokia N9。
@@ -93,14 +93,14 @@ Please evaluate the risks yourself before using it on a device that is not runni
 - 如本项目中的任何图标、名称或其他资源侵犯了版权，请通过项目 Issues 或仓库页面联系作者，收到通知后将立即移除相关内容。
 
 
-## Acknowledgements
+## Acknowledgements / 致谢
 
 - [Shizuku](https://github.com/RikkaApps/Shizuku) (RikkaApps) — privileged API access without root.
 - [Open-Meteo](https://open-meteo.com/) and [ip-api](https://ip-api.com/) — free weather and geolocation data.
 - [Photon](https://photon.komoot.io/) (Komoot) — multilingual geocoding based on OpenStreetMap, used for city search in non-Latin languages.
 
 
-## Donate
+## Donate / 捐赠
 - If you like this app and want to support its continued development, you can tip the author via WeChat. Support directly speeds up development.
 - 如果你喜欢这款应用并想支持其持续开发，可以通过微信给作者打赏。支持会直接加速开发。
 - ![Donation QR code](https://github.com/kouxiaofang/meego-launcher/blob/09d942cd11d8ce29e3d064a3ee6bab4fa01dde3d/wechatpay.png?raw=true)
