@@ -1,7 +1,8 @@
 # meego-launcher
 
-A third-party Android launcher that recreates the look and feel of the MeeGo / Nokia N9 home screen.
-这是一款模仿 MeeGo / Nokia N9 安卓桌面的第三方桌面。
+- A third-party Android launcher that recreates the look and feel of the MeeGo / Nokia N9 home screen.
+- 这是一款模仿 MeeGo / Nokia N9 安卓桌面的第三方桌面。
+- ![app screenshot]https://github.com/kouxiaofang/meego-launcher/blob/bc48a683e26668c6a676aed6289a884f3912247a/app%20screenshot.jpg
 
 ## Release Notes / 说明
 
