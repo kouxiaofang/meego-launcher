@@ -6,6 +6,16 @@
 
 ## Release Notes / 说明
 
+### v3.1
+- Added 6 new style home clock, you can left/right swipe to change.
+- 新增6种样式的主页时钟，左右滑动切换。
+- Home clock can be moved and resized basing on the 4-columns grid.
+- 主页建立4列网格系统，自由调节时钟尺寸和位置。
+- Home clock supports hiding and restoring display.
+- 主页时钟支持隐藏和恢复显示。
+- Fix known bugs.
+- 修复已知bug。
+
 ### v3.0
 - Multilingual support: English is the default, Chinese & Traditional Chinese are supported.
 - 多语言支持：默认英文，支持中文与繁体中文。
