@@ -6,6 +6,16 @@
 
 ## Release Notes / 说明
 
+### v3.2
+- Icon size adjusting supported.
+- 支持图标尺寸调整。
+- Dark mode supported, automatically switching according to system setting.
+- 支持深色模式，随系统设置自动切换。
+- Home clock animation is now smoother.
+- 优化页面显示与动画效果。
+- Fix known bugs.
+- 修复已知bug。
+
 ### v3.1
 - Added 6 new style home clock, you can left/right swipe to change.
 - 新增6种样式的主页时钟，左右滑动切换。
@@ -23,18 +33,16 @@
 - 禁用了系统默认动画；模仿 HyperOS 4重绘了主屏与应用抽屉的启动/退出动画。
 - App clones are shown as independent entries instead of sharing the main app's entry.
 - 应用分身的图标与主页卡片独立显示，不再与主应用共享。
-- Navigation keys could be hide or restored through swiping-down menu. If you hide Navigation keys, third-party gesture navigation software is necessary.
-- 可通过下滑菜单隐藏或恢复虚拟导航键。隐藏导航键前需要安装并启用第三方手势导航软件。
+- Navigation keys could be hide or restored. If you hide Navigation keys, third-party gesture navigation software is necessary.
+- 可隐藏或恢复虚拟导航键。隐藏导航键前需要安装并启用第三方手势导航软件。
 - Fix known bugs.
 - 修复已知bug。
 
 ### v2.0
 - Home cards: the card aspect ratio now matches the screen size.
 - 桌面卡片：卡片宽高比改为与屏幕尺寸一致。
-- Music card: added previous, play/pause and next controls, this needs notification read, reply & control access.
-- 音乐卡片：新增上一首、播放/暂停和下一首控件，需要通知读取权限。
-- Video card: added a play/pause button.
-- 视频卡片：新增播放/暂停按钮。
+- Music card: added previous, play/pause and next controls. Video card: added a play/pause button. This needs notification read access.
+- 音乐卡片：新增上一首、播放/暂停和下一首控件，视频卡片：新增播放/暂停按钮。需要通知读取权限。
 - Check for updates: added version checking; the APK is downloaded to `Download` and the installer is launched automatically.
 - 检查更新：新增版本检测；APK 下载到 `Download` 目录并自动启动安装器。
 - Fix known bugs.
@@ -57,19 +65,19 @@
 - HyperOS 未开放其内置的时钟和天气小组件，因此本项目自带了两个时钟小组件和两个天气小组件。小组件页面可关闭。
 
 ### Misc / 其他
-- Double-tap an empty area of the home screen to lock the screen (requires Shizuku or Root).
-- 双击桌面空白区域锁屏（需要 Shizuku 或 Root）
+- Double-tap an empty area of the home screen to lock the screen (requires Shizuku).
+- 双击桌面空白区域锁屏（需要 Shizuku）
 - Backup / restore: export the app drawer layout and the widget layout to `Download/MeegoBackup`, and restore them with one tap after switching phones or reinstalling.
 - 备份/恢复：将应用抽屉布局和小组件布局导出到 `Download/MeegoBackup`，换机或重装后一键恢复。
 
 
 ## Requirements / 运行要求
 
-> **Displaying and managing background tasks requires root or the latest version of Shizuku, with the Shizuku service kept running.**
-> **主页显示和管理后台任务需要 root 或最新版 Shizuku，并保持 Shizuku 服务运行。**
+> **Displaying and managing background tasks requires the latest version of Shizuku, with the Shizuku service kept running.**
+> **主页显示和管理后台任务需要最新版 Shizuku，并保持 Shizuku 服务运行。**
 
-- The launcher itself starts and displays, but the following core features depend on Shizuku (or Root) authorization:
-- 桌面本身可以启动并显示，但以下核心功能依赖 Shizuku（或 Root）授权：
+- The launcher itself starts and displays, but the following core features depend on Shizuku authorization:
+- 桌面本身可以启动并显示，但以下核心功能依赖 Shizuku 授权：
   - Reading app usage records (the "Usage access" permission can also be granted separately).
   - 读取应用使用记录（“使用情况访问”权限也可单独授予）。
   - Stopping other apps' background processes from the card page.
@@ -78,8 +86,8 @@
   - 双击锁屏。
 - If Shizuku is outdated or not running, the related features degrade or become unavailable, and a hint is shown on the page.
 - 如果 Shizuku 版本过旧或未运行，相关功能将降级或不可用，并在页面上显示提示。
-- Without Root, Shizuku or "Usage access", the card page may appear empty with a permission hint card.
-- 没有 Root、Shizuku 或“使用情况访问”时，卡片页面可能显示为空，并带有权限提示卡片。
+- Without Shizuku or "Usage access", the card page may appear empty with a permission hint card.
+- 没有 Shizuku 或“使用情况访问”时，卡片页面可能显示为空，并带有权限提示卡片。
 
 
 ## Compatibility / 兼容性
