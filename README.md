@@ -11,7 +11,7 @@
 - 支持图标尺寸调整。
 - Dark mode supported, automatically switching according to system setting.
 - 支持深色模式，随系统设置自动切换。
-- Home clock animation is now smoother.
+- Optimized display and animation effects.
 - 优化页面显示与动画效果。
 - Fix known bugs.
 - 修复已知bug。
