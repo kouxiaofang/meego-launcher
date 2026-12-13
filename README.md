@@ -57,16 +57,16 @@
 - 最近任务以卡片形式排布：下滑打开菜单，长按卡片进入清理模式，点击 × 停止该应用的后台进程，下滑一次性清理所有后台任务。
 
 ### App drawer / 应用抽屉
-- Supports switching between 4/5-column layouts, hiding/showing labels, placing folders first/last, and hiding/showing notification badges; swipe down to open the menu.
-- 支持 4/5 列布局切换、隐藏/显示应用名称、文件夹置于最前/最后，隐藏/显示通知角标；下滑打开菜单操作。
+- Supported switching between 4/5-column layouts, hiding/showing labels, icon size adjusting, placing folders forward/behind, and hiding/showing notification badges; swipe down to open the menu.
+- 支持 4/5 列布局切换、隐藏/显示应用名称、图标大小调节、文件夹置于最前/最后，隐藏/显示通知角标；下滑打开菜单操作。
 
 ### Widgets page / 小组件页面
-- HyperOS does not expose its built-in clock and weather widgets, so this project ships two clock widgets and two weather widgets of its own. The widgets page can be closed.
-- HyperOS 未开放其内置的时钟和天气小组件，因此本项目自带了两个时钟小组件和两个天气小组件。小组件页面可关闭。
+- HyperOS4 does not expose its built-in clock and weather widgets, so this project ships two clock widgets and two weather widgets of its own. The widgets page can be closed.
+- HyperOS4 未开放其内置的时钟和天气小组件，因此本项目自带了两个时钟小组件和两个天气小组件。小组件页面可关闭。
 
 ### Misc / 其他
-- Double-tap an empty area of the home screen to lock the screen (requires Shizuku).
-- 双击桌面空白区域锁屏（需要 Shizuku）
+- Double-tap an empty area of the home screen to lock the screen, hidding Navigation keys (requires Shizuku).
+- 双击桌面空白区域锁屏，隐藏虚拟按键（需要 Shizuku）。
 - Backup / restore: export the app drawer layout and the widget layout to `Download/MeegoBackup`, and restore them with one tap after switching phones or reinstalling.
 - 备份/恢复：将应用抽屉布局和小组件布局导出到 `Download/MeegoBackup`，换机或重装后一键恢复。
 
