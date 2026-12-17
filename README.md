@@ -6,6 +6,12 @@
 
 ## Release Notes / 说明
 
+### v3.3
+- Reduced energy consumption.
+- 优化耗电问题。
+- Home cards support Locking to prevent being cleared and Blurred to protect privacy.
+- 支持主页卡片锁定和模糊。
+
 ### v3.2
 - Icon size adjusting supported.
 - 支持图标尺寸调整。
@@ -13,8 +19,6 @@
 - 支持深色模式，随系统设置自动切换。
 - Optimized display and animation effects.
 - 优化页面显示与动画效果。
-- Fix known bugs.
-- 修复已知bug。
 
 ### v3.1
 - Added 6 new style home clock, you can left/right swipe to change.
@@ -23,8 +27,6 @@
 - 主页建立4列网格系统，自由调节时钟尺寸和位置。
 - Home clock supports hiding and restoring display.
 - 主页时钟支持隐藏和恢复显示。
-- Fix known bugs.
-- 修复已知bug。
 
 ### v3.0
 - Multilingual support: English is the default, Chinese & Traditional Chinese are supported.
@@ -35,8 +37,6 @@
 - 应用分身的图标与主页卡片独立显示，不再与主应用共享。
 - Navigation keys could be hide or restored. If you hide Navigation keys, third-party gesture navigation software is necessary.
 - 可隐藏或恢复虚拟导航键。隐藏导航键前需要安装并启用第三方手势导航软件。
-- Fix known bugs.
-- 修复已知bug。
 
 ### v2.0
 - Home cards: the card aspect ratio now matches the screen size.
@@ -45,8 +45,6 @@
 - 音乐卡片：新增上一首、播放/暂停和下一首控件，视频卡片：新增播放/暂停按钮。需要通知读取权限。
 - Check for updates: added version checking; the APK is downloaded to `Download` and the installer is launched automatically.
 - 检查更新：新增版本检测；APK 下载到 `Download` 目录并自动启动安装器。
-- Fix known bugs.
-- 修复已知bug。
 
 ### v1.0
 > **The home screen, app drawer and widgets page loop horizontally when swiped**
@@ -70,7 +68,6 @@
 - Backup / restore: export the app drawer layout and the widget layout to `Download/MeegoBackup`, and restore them with one tap after switching phones or reinstalling.
 - 备份/恢复：将应用抽屉布局和小组件布局导出到 `Download/MeegoBackup`，换机或重装后一键恢复。
 
-
 ## Requirements / 运行要求
 
 > **Displaying and managing background tasks requires the latest version of Shizuku, with the Shizuku service kept running.**
@@ -88,7 +85,6 @@
 - 如果 Shizuku 版本过旧或未运行，相关功能将降级或不可用，并在页面上显示提示。
 - Without Shizuku or "Usage access", the card page may appear empty with a permission hint card.
 - 没有 Shizuku 或“使用情况访问”时，卡片页面可能显示为空，并带有权限提示卡片。
-
 
 ## Compatibility / 兼容性
 
@@ -110,13 +106,11 @@ Please evaluate the risks yourself before using it on a device that is not runni
 - If any icon, name or other asset in this project infringes copyright, please contact the author through the project Issues or the repository page, and the content will be removed immediately upon notice.
 - 如本项目中的任何图标、名称或其他资源侵犯了版权，请通过项目 Issues 或仓库页面联系作者，收到通知后将立即移除相关内容。
 
-
 ## Acknowledgements / 致谢
 
 - [Shizuku](https://github.com/RikkaApps/Shizuku) (RikkaApps) — privileged API access without root.
 - [Open-Meteo](https://open-meteo.com/) and [ip-api](https://ip-api.com/) — free weather and geolocation data.
 - [Photon](https://photon.komoot.io/) (Komoot) — multilingual geocoding based on OpenStreetMap, used for city search in non-Latin languages.
-
 
 ## Donate / 捐赠
 - If you like this app and want to support its continued development, you can tip the author via WeChat. Support directly speeds up development.
