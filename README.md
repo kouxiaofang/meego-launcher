@@ -11,6 +11,8 @@
 - 优化耗电问题。
 - Home cards support Locking to prevent being cleared and Blurred to protect privacy.
 - 支持主页卡片锁定和模糊。
+- Long pressing app icon added shortcut menu.
+- 长按应用图标新增快捷菜单。
 
 ### v3.2
 - Icon size adjusting supported.
